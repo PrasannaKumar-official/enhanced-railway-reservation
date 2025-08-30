@@ -16,8 +16,8 @@ let db;
     db = await mysql.createConnection({
       host: '127.0.0.1',
       user: 'root',
-      password: 'ragul.cs22',
-      database: 'auth_db',
+      password: 'pk_007',
+      database: 'railwaydb',
     });
     console.log('Connected to database');
   } catch (err) {
